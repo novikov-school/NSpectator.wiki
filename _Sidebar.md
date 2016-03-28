@@ -2,7 +2,6 @@
 
 **[[NSpectator]]**<br/>
 **[[Summary]]**<br/>
-**[[Release Notes]]**<br/>
 **[[License]]**<br/>
 
 **Getting Started**
@@ -11,3 +10,4 @@
 
 **Writing Tests**
   * [[Spec]]
+  * [[Execution-Orders]]

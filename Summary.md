@@ -1,0 +1,1 @@
+NSpectator is inspired by RSpec and originally based on NSpec BDD framework for .NET of the xSpec (context/specification) flavor. NSpectator is intended to be used to drive development through specifying behavior at the unit level. NSpectator using more flexible FluentAssertions library. It`s important not to depend on specific unit test framework.
