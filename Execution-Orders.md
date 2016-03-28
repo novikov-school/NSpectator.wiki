@@ -9,7 +9,8 @@ using System;
 
 namespace SpecExecutionOrder
 {
-    abstract class Parent_class : Spec // this can be either an abstract class, or just a class
+    // this can be either an abstract class, or just a class
+    abstract class Parent_class : Spec
     {
         public const int indentSize = 3;
         public static string order = "\n\n";
@@ -148,7 +149,7 @@ namespace SpecExecutionOrder
 }
 ```
 
-And the output for the spec above. Take note, NSpec follows the RSpec convention of executing `beforeAll` blocks prior to executing `beforeEach` blocks when building a test context. This can be seen in the output where the `child: before all` block is executed prior to the `parent: before each` block.
+And the output for the spec above. Take note, NSpectator follows the RSpec convention of executing `beforeAll` blocks prior to executing `beforeEach` blocks when building a test context. This can be seen in the output where the `child: before all` block is executed prior to the `parent: before each` block.
 
 <pre>
 parent: before all
