@@ -1,0 +1,2 @@
+NSpectator's Execution Order Demonstration. 
+This wiki entry was created to help visualize the execution order of inherited and abstract classes, as well as that of before/afterAll methods and sub-contexts.
