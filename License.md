@@ -1,8 +1,8 @@
 <h2>NSpectator License</h2>
 
-<p><b>Copyright (c) 2011 Matt Florence, Amir Rajan</b></p>
-<p><b>Copyright (c) 2011 The NSpec Development Team</b></p>
-<p><b>Copyright (c) 2016 The Nspectator Development Team</b></p>
+<p>Copyright (c) 2011 Matt Florence, Amir Rajan</p>
+<p>Copyright (c) 2011 The NSpec Development Team</p>
+<p>Copyright (c) 2016 The NSpectator Development Team</p>
 
 <p>Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

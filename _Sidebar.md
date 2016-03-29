@@ -8,7 +8,7 @@
   * [[Installation]]
 
 **Writing Tests**
-  * [[Your-first-Spec]]
-  * [[Execution-Orders]]
+  * [[Your first Spec]]
+  * [[Execution Orders]]
 
 **[[Contributing]]**<br/>
