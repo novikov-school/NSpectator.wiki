@@ -1,15 +1,14 @@
 **[[Home]]**
 
-**[[NSpectator]]**<br/>
+**[[About-NSpectator]]**<br/>
 **[[Summary]]**<br/>
 **[[License]]**<br/>
 
 **Getting Started**
   * [[Installation]]
-  * [[Upgrading]]
 
 **Writing Tests**
-  * [[Spec]]
+  * [[Your-first-Spec]]
   * [[Execution-Orders]]
 
 **[[Contributing]]**<br/>
