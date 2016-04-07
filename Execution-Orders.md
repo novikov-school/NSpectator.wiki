@@ -21,16 +21,16 @@ namespace SpecExecutionOrder
             Console.WriteLine(s);
         }
 
-        protected void Increase(string s)
+        protected void WriteLinePadRight(string s)
         {
-            Write(s);
+            WriteLine(s);
             indent += indentSize;
         }
 
-        protected void Decrease(string s)
+        protected void WriteLinePadLeft(string s)
         {
             indent -= indentSize;
-            Write(s);
+            WriteLine(s);
         }
 
         protected void Write(string s)
@@ -38,9 +38,14 @@ namespace SpecExecutionOrder
             order += s.PadLeft(s.Length + indent);
         }
 
+		protected void WriteLine(string s)
+        {
+            Write(s + "\n");
+        }
+		
         void before_all()
         {
-            Increase("parent: before all\n");
+            WriteLinePadRight("parent: before all\n");
         }
 
         void before_each()
@@ -70,7 +75,7 @@ namespace SpecExecutionOrder
 
         void after_all()
         {
-            Decrease("parent: after all\n");
+            WriteLinePadLeft("parent: after all\n");
             Print(order);
         }
     }
@@ -79,70 +84,70 @@ namespace SpecExecutionOrder
     {
         void before_all()
         {
-            Increase("child: before all\n");
+            WriteLinePadRight("child: before all\n");
         }
 
         void before_each()
         {
-            Write("child: before each\n");
+            WriteLine("child: before each");
         }
 
         void act_each()
         {
-            Write("child: act each\n");
+            WriteLine("child: act each");
         }
 
         void it_works_child_3()
         {
-            Write("child: it works 3\n");
+            WriteLine("child: it works 3");
         }
 
         void it_works_child_4()
         {
-            Write("child: it works 4\n");
+            WriteLine("child: it works 4");
         }
 
         void after_each()
         {
-            Write("child: after each\n");
+            WriteLine("child: after each");
         }
 
         void after_all()
         {
-            Decrease("child: after all\n");
+            WriteLinePadLeft("child: after all\n");
         }
 
         void method_level_context()
         {
-            beforeAll = () => Increase("method: before all\n");
+            beforeAll = () => WriteLinePadRight("method: before all");
 
-            before = () => Write("method: before each\n");
+            before = () => WriteLine("method: before each");
 
-            act = () => Write("method: act each\n");
+            act = () => WriteLine("method: act each");
 
-            it["it works method 5"] = () => Write("method: it works 5\n");
+            it["it works method 5"] = () => WriteLine("method: it works 5");
 
-            it["it works method 6"] = () => Write("method: it works 6\n");
+            it["it works method 6"] = () => WriteLine("method: it works 6");
 
-            after = () => Write("method: after each\n");
+            after = () => WriteLine("method: after each");
 
-            afterAll = () => Decrease("method: after all\n");
+            afterAll = () => WriteLinePadLeft("method: after all");
 
             context["sub context"] = () =>
             {
-                beforeAll = () => Increase("sub: before all\n");
+                beforeAll = () => WriteLinePadRight("sub: before all");
 
-                before = () => Write("sub: before each\n");
+                before = () => WriteLine("sub: before each");
 
-                act = () => Write("sub: act each\n");
+                act = () => WriteLine("sub: act each");
 
-                it["it works sub 7"] = () => Write("sub: it works 7 \n");
+                it["it works sub 7"] = () => WriteLine("sub: it works 7");
 
-                it["it works sub 8"] = () => Write("sub: it works 8 \n");
+                it["it works sub 8"] = () => WriteLine("sub: it works 8");
 
-                after = () => Write("sub: after each\n");
+                after = () => WriteLine("sub: after each");
 
-                afterAll = () => Decrease("sub: after all\n");
+                afterAll = () => WriteLinePadLeft("sub: after all");
             };
         }
     }

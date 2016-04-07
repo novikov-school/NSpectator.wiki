@@ -7,8 +7,12 @@
 **Getting Started**
   * [[Installation]]
 
-**Writing Tests**
+**Writing Specs**
   * [[Your first Spec]]
   * [[Execution Orders]]
-
+  
+**Running Specs**
+  * [[Run with SpecRunner]]
+  * [[Run with NUnit]]
+  
 **[[Contributing]]**<br/>

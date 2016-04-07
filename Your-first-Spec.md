@@ -19,7 +19,7 @@ class Describe_prime_factors : Spec
           { 9, new[] { 3, 3 } },
 
       }.Do((given, expected) =>
-          it["{0} should be {1}".With(given, expected)] = () => given.Primes().Should().Be(expected)
+          it[$"{given} should be {expected}"] = () => given.Primes().Should().Be(expected)
       );
   }
 }
